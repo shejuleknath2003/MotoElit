@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoElite | Premium Two-Wheeler Insurance</title>
+    <meta name="description" content="Compare and buy the best two-wheeler insurance plans with MotoElite. Fast, secure, and affordable bike insurance online.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons for modern look -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="glass-morphism h-navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-text">Moto<span>Elite</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how-it-works">How it Works</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-primary login-btn">Login</a>
+                <div class="mobile-toggle" id="mobile-toggle">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-text-content">
+                <h1 class="hero-title">Protect Your Ride With <span>Elite Confidence</span></h1>
+                <p class="hero-subtitle">Compare quotes from top insurers and save up to 80% on your bike insurance. Instant policy issuance in 2 minutes.</p>
+                
+                <div class="trust-badges">
+                    <div class="badge-item">
+                        <i data-lucide="shield-check"></i>
+                        <span>Secure Checkout</span>
+                    </div>
+                    <div class="badge-item">
+                        <i data-lucide="zap"></i>
+                        <span>Instant Support</span>
+                    </div>
+                    <div class="badge-item">
+                        <i data-lucide="users"></i>
+                        <span>2M+ Happy Riders</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quote Form Card -->
+            <div class="quote-card glass-morphism">
+                <div class="form-tabs">
+                    <button class="tab-btn active" data-tab="reg">With Reg No.</button>
+                    <button class="tab-btn" data-tab="no-reg">Without Reg No.</button>
+                    <button class="tab-btn" data-tab="new">Brand New Bike</button>
+                </div>
+                
+                <div class="tab-content active" id="tab-reg">
+                    <label for="reg-no">Enter Vehicle Registration Number</label>
+                    <div class="input-group">
+                        <input type="text" id="reg-no" placeholder="e.g. MH 12 AB 1234">
+                        <button class="btn btn-primary">View Quotes</button>
+                    </div>
+                    <p class="helper-text">Example: MH12AB1234</p>
+                </div>
+
+                <!-- Hidden tabs for now, will be toggled by JS -->
+                <div class="tab-content" id="tab-no-reg" style="display: none;">
+                    <label>Select Your Bike Details</label>
+                    <div class="dropdown-group">
+                        <select id="make"><option value="">Select Make</option></select>
+                        <select id="model"><option value="">Select Model</option></select>
+                        <button class="btn btn-primary full-width">View Quotes</button>
+                    </div>
+                </div>
+
+                <div class="tab-content" id="tab-new" style="display: none;">
+                    <label>Select Brand New Bike Details</label>
+                    <div class="dropdown-group">
+                        <select id="new-bike"><option value="">Select Brand</option></select>
+                        <button class="btn btn-primary full-width">View Quotes</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-accent"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Why Choose <span>MotoElite?</span></h2>
+                <p>Experience the ultimate peace of mind with our curated insurance features.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-morphism reveal">
+                    <div class="feature-icon"><i data-lucide="badge-percent"></i></div>
+                    <h3>Best Prices Guaranteed</h3>
+                    <p>Compare multiple insurers to find the most competitive premiums in the market.</p>
+                </div>
+                <div class="feature-card glass-morphism reveal">
+                    <div class="feature-icon"><i data-lucide="clock"></i></div>
+                    <h3>2-Minute Issuance</h3>
+                    <p>No paperwork, no hassle. Get your digital policy instantly after payment.</p>
+                </div>
+                <div class="feature-card glass-morphism reveal">
+                    <div class="feature-icon"><i data-lucide="handshake"></i></div>
+                    <h3>99% Claim Assistance</h3>
+                    <p>Dedicated support team to guide you through every step of your claim journey.</p>
+                </div>
+                <div class="feature-card glass-morphism reveal">
+                    <div class="feature-icon"><i data-lucide="wrench"></i></div>
+                    <h3>Cashless Garages</h3>
+                    <p>Access to 5,000+ networked garages across India for stress-free repairs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section id="how-it-works" class="how-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Easy 3-Step <span>Protection</span></h2>
+            </div>
+            <div class="steps-container">
+                <div class="step reveal">
+                    <div class="step-number">01</div>
+                    <h4>Enter Details</h4>
+                    <p>Provide your vehicle number or brand details to get started.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-number">02</div>
+                    <h4>Compare Plans</h4>
+                    <p>Customize your IDV, add-ons, and choose the best plan for you.</p>
+                </div>
+                <div class="step reveal">
+                    <div class="step-number">03</div>
+                    <h4>Ride Securely</h4>
+                    <p>Pay online and receive your policy document via email instantly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Frequently Asked <span>Questions</span></h2>
+            </div>
+            <div class="faq-accordion">
+                <div class="faq-item reveal">
+                    <div class="faq-question">What is Third Party Insurance? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">Third-party insurance is mandatory by law and covers damages caused by your vehicle to another person or property.</div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">Why do I need Comprehensive Cover? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">Comprehensive cover protects your own bike against theft, fire, natural disasters, and accidents, in addition to third-party liability.</div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">What is No Claim Bonus (NCB)? <i data-lucide="chevron-down"></i></div>
+                    <div class="faq-answer">NCB is a discount on the premium offered by insurance companies for not making a claim during the policy period.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 MotoElite Insurance. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Footer CTA for Mobile -->
+    <div class="sticky-cta glass-morphism">
+        <input type="text" placeholder="Enter RC Number">
+        <button class="btn btn-secondary">Get Quote</button>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
